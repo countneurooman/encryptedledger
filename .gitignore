@@ -1,0 +1,32 @@
+﻿# Node
+**/node_modules/
+**/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Editors
+.vscode/
+.idea/
+
+# Build outputs
+**/dist/
+**/build/
+**/.turbo/
+**/.vercel/
+**/coverage/
+**/.cache/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Hardhat
+backend/artifacts/
+backend/cache/
